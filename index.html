@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Summary Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'blue-100': 'hsl(225, 100%, 94%)',
+            'blue-700': 'hsl(245, 75%, 52%)',
+            'blue-50': 'hsl(225, 100%, 98%)',
+            'gray-600': 'hsl(224, 23%, 55%)',
+            'blue-950': 'hsl(223, 47%, 23%)',
+          },
+          fontFamily: {
+            'red-hat': ['Red Hat Display', 'sans-serif'],
+          },
+          backgroundImage: {
+            'pattern-desktop': "url('./images/pattern-background-desktop.svg')",
+            'pattern-mobile': "url('./images/pattern-background-mobile.svg')",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-blue-100 bg-pattern-mobile sm:bg-pattern-desktop bg-no-repeat bg-top flex justify-center items-center min-h-screen py-8">
+  <section class="flex flex-col items-center bg-white w-full mx-8 sm:w-[450px] rounded-[20px] shadow-[0px_20px_40px_rgba(0,0,0,0.1)]">
+
+    <!-- Top Image -->
+    <img src="images/illustration-hero.svg" alt="Music Illustration" class="rounded-tl-[20px] rounded-tr-[20px]">
+
+    <!-- Card Content -->
+    <div class="p-[20px] sm:p-[40px] text-center">
+
+      <!-- Heading -->
+      <h1 class="text-blue-950 text-[24px] mb-[20px] font-black">Order Summary</h1>
+
+      <!-- Description -->
+      <p class="text-gray-600 text-[16px] mb-[30px] sm:px-[20px] leading-[1.5]">
+        You can now listen to millions of songs,
+        audiobooks, and podcasts on any device
+        anywhere you like!
+      </p>
+
+      <!-- Plan Section -->
+      <div class="flex items-center justify-between bg-blue-50 p-[12px] sm:p-[20px] rounded-[10px] mb-[30px]">
+
+        <div class="flex items-center gap-[10px] sm:gap-[20px]">
+
+          <div class="w-full">
+            <img src="images/icon-music.svg" alt="Music Icon">
+          </div>
+
+          <div>
+            <h2 class="text-blue-950 text-[14px] sm:text-[17px] font-black whitespace-nowrap">Annual Plan</h2>
+            <p class="text-gray-600 text-[14px] sm:text-[17px] font-bold">$59.99/year</p>
+          </div>
+
+        </div>
+
+        <a href="#" class="font-bold sm:text-[17px]">Change</a>
+
+      </div>
+
+      <!-- Payment Button -->
+      <button class="bg-blue-700 text-white py-[15px] w-full rounded-[10px] text-[17px] font-black border-none cursor-pointer shadow-[0px_10px_20px_rgba(66,103,244,0.3)]">
+        Proceed to Payment
+      </button>
+
+      <!-- Cancel Button -->
+      <button class="bg-transparent text-gray-600 py-[15px] w-full rounded-[10px] text-[17px] font-bold border-none cursor-pointer">
+        Cancel Order
+      </button>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>
